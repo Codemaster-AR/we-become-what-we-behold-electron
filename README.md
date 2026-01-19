@@ -7,7 +7,7 @@ This project is a desktop app version of the original, optimized for performance
 ### App Download
 
 You can download the app zip file from:
-https://drive.google.com/file/d/1ulxa6vDfmD24T4nwsOg1I4AP-mHgG0hU/view?usp=sharing
+[https://github.com/Codemaster-AR/we-become-what-we-behold-electron/releases/tag/v1.0.0](https://github.com/Codemaster-AR/we-become-what-we-behold-electron/releases/tag/v1.0.0)
 
 ### Prerequisites
 
